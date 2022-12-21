@@ -1,0 +1,1 @@
+I'm trying to run the donkey car concepts using ros2. The University of San Diego looks like it has appropriate ros2 code. I'm up to the stage where I've recorded the camera image and steering accelerator and brake. Now I'm looking at TubRecord to understand how to train the data. 
