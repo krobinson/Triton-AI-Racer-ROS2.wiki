@@ -10,5 +10,5 @@ Changes in the model are then written to ?
 
 Options:
 
-1. Training Node starts. Reads in file. And trains it. And writes to file.
+1. Training Node starts. Reads in file to a data structure. And trains it. And writes model to a file.
 2. Training Node starts along with Reader Node. This would involve sending messages from the reader node to the trainer node. The results are put in a writer node.
